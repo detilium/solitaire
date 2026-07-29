@@ -76,7 +76,7 @@ func initialize_deck() -> void:
 			card.value = value
 			card.suit = suit as Utils.Suit
 			deck.append(card)
-	seed(1)
+	
 	deck.shuffle()
 
 # Build piles
