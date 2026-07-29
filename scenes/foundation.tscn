@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c5rumujnfy5jh"]
+
+[ext_resource type="Script" uid="uid://bsllhjqat1e2u" path="res://scripts/foundation.gd" id="1_346er"]
+[ext_resource type="Texture2D" uid="uid://csnqaqg01tf2f" path="res://art/cards/Card_Slot.png" id="2_346er"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
+size = Vector2(56, 80)
+
+[node name="Foundation" type="Node2D" unique_id=317919750]
+scale = Vector2(4, 4)
+script = ExtResource("1_346er")
+
+[node name="Image" type="Sprite2D" parent="." unique_id=1874473747]
+texture_filter = 1
+texture = ExtResource("2_346er")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=947350980 groups=["foundation"]]
+collision_layer = 2
+collision_mask = 2
+
+[node name="Collision" type="CollisionShape2D" parent="Area2D" unique_id=1966478721]
+shape = SubResource("RectangleShape2D_0xm2m")

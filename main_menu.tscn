@@ -1,0 +1,116 @@
+[gd_scene format=3 uid="uid://p8ncdhqu278m"]
+
+[ext_resource type="Script" uid="uid://c2fvuy627u6ji" path="res://scripts/main_menu.gd" id="1_glbon"]
+[ext_resource type="Texture2D" uid="uid://ctdm7i1babug6" path="res://art/cards/1_Clubs.png" id="1_jix8l"]
+[ext_resource type="Texture2D" uid="uid://dy4nwfth0h7fu" path="res://art/cards/1_Diamonds.png" id="2_glbon"]
+[ext_resource type="FontFile" uid="uid://by05ap1jmmdlr" path="res://fonts/monogram.ttf" id="2_nlkkf"]
+[ext_resource type="Texture2D" uid="uid://da77ve0iw12bi" path="res://art/cards/1_Spades.png" id="3_nlkkf"]
+[ext_resource type="Theme" uid="uid://b6c7r1gddi3b4" path="res://themes/default.tres" id="3_qe12f"]
+[ext_resource type="Texture2D" uid="uid://dath2vbhqc0u5" path="res://art/cards/1_Hearts.png" id="4_qe12f"]
+
+[node name="MainMenu" type="Control" unique_id=1977261154]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_glbon")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1719830220]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.26316667, 0.5, 0.255, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=453901836]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 150
+theme_override_constants/margin_top = 150
+theme_override_constants/margin_right = 150
+theme_override_constants/margin_bottom = 150
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer" unique_id=734418336]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer2" unique_id=1115481261]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("2_nlkkf")
+theme_override_font_sizes/font_size = 250
+text = "Solitaire"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer2" unique_id=738483709]
+custom_minimum_size = Vector2(750, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+theme_override_constants/separation = 25
+
+[node name="PlayButton" type="Button" parent="MarginContainer/VBoxContainer2/VBoxContainer" unique_id=669691692]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 75)
+layout_mode = 2
+theme = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 70
+text = "PLAY"
+
+[node name="SettingsButton" type="Button" parent="MarginContainer/VBoxContainer2/VBoxContainer" unique_id=2079741243]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 75)
+layout_mode = 2
+theme = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 70
+text = "SETTINGS"
+
+[node name="QuitButton" type="Button" parent="MarginContainer/VBoxContainer2/VBoxContainer" unique_id=17095384]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 75)
+layout_mode = 2
+theme = ExtResource("3_qe12f")
+theme_override_font_sizes/font_size = 70
+text = "QUIT"
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1729198217]
+position = Vector2(2380, 1496.0001)
+rotation = -0.3018249
+scale = Vector2(1.25, 1.25)
+
+[node name="Clubs" type="Sprite2D" parent="Node2D" unique_id=1391401852]
+texture_filter = 1
+position = Vector2(-130.74994, -383.02032)
+rotation = -0.45081908
+scale = Vector2(10, 10)
+texture = ExtResource("1_jix8l")
+
+[node name="Diamonds" type="Sprite2D" parent="Node2D" unique_id=534550522]
+texture_filter = 1
+position = Vector2(9.249939, -383.02063)
+rotation = -0.21049383
+scale = Vector2(10, 10)
+texture = ExtResource("2_glbon")
+
+[node name="Spades" type="Sprite2D" parent="Node2D" unique_id=46826464]
+texture_filter = 1
+position = Vector2(153.25, -363.02045)
+scale = Vector2(10, 10)
+texture = ExtResource("3_nlkkf")
+
+[node name="Hearts" type="Sprite2D" parent="Node2D" unique_id=1587615230]
+texture_filter = 1
+position = Vector2(285.24988, -319.0202)
+rotation = 0.22535801
+scale = Vector2(10, 10)
+texture = ExtResource("4_qe12f")
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer2/VBoxContainer/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer2/VBoxContainer/SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer2/VBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]

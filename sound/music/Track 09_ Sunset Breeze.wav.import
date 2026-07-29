@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://vy2ddgyxiblh"
+path="res://.godot/imported/Track 09_ Sunset Breeze.wav-43e27e54caa16c6d3bb4c09b7ad7ad03.sample"
+
+[deps]
+
+source_file="res://sound/music/Track 09_ Sunset Breeze.wav"
+dest_files=["res://.godot/imported/Track 09_ Sunset Breeze.wav-43e27e54caa16c6d3bb4c09b7ad7ad03.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,9 @@
+[gd_resource type="Theme" format=3 uid="uid://b6c7r1gddi3b4"]
+
+[ext_resource type="FontFile" uid="uid://by05ap1jmmdlr" path="res://fonts/monogram.ttf" id="1_2g1ym"]
+
+[resource]
+resource_name = "Default"
+default_font = ExtResource("1_2g1ym")
+default_font_size = 50
+Button/styles/normal = null

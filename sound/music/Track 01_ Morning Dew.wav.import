@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://djcm424hc7lyq"
+path="res://.godot/imported/Track 01_ Morning Dew.wav-914a4b2450b8845e82a04a9f6908606c.sample"
+
+[deps]
+
+source_file="res://sound/music/Track 01_ Morning Dew.wav"
+dest_files=["res://.godot/imported/Track 01_ Morning Dew.wav-914a4b2450b8845e82a04a9f6908606c.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

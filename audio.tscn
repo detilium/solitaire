@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://cjtpt4ihr010k"]
+
+[ext_resource type="Script" uid="uid://4il8edsyyagq" path="res://scripts/audio_manager.gd" id="1_qc0l7"]
+[ext_resource type="AudioStream" uid="uid://djcm424hc7lyq" path="res://sound/music/Track 01_ Morning Dew.wav" id="2_cqcg1"]
+[ext_resource type="AudioStream" uid="uid://61pc0yxh1i0k" path="res://sound/music/Track 02_ Cozy Library.wav" id="3_564a7"]
+[ext_resource type="AudioStream" uid="uid://dmfhqserg0xge" path="res://sound/music/Track 03_ Afternoon Nap.wav" id="4_qf6oy"]
+[ext_resource type="AudioStream" uid="uid://qjit2lo8j85t" path="res://sound/music/Track 04_ Rainy Windowpane.wav" id="5_tor12"]
+[ext_resource type="AudioStream" uid="uid://ci4dbs7tuxnxb" path="res://sound/music/Track 05_ Warm Teacup.wav" id="6_fajnq"]
+[ext_resource type="AudioStream" uid="uid://d2tym6tx5kyao" path="res://sound/music/Track 06_ Starlit Garden.wav" id="7_f6syg"]
+[ext_resource type="AudioStream" uid="uid://rjeooc3peoqg" path="res://sound/music/Track 07_ Walking on Clouds.wav" id="8_enkql"]
+[ext_resource type="AudioStream" uid="uid://bcy4w7kgb1ijj" path="res://sound/music/Track 08_ Old Photo Album.wav" id="9_il71m"]
+[ext_resource type="AudioStream" uid="uid://vy2ddgyxiblh" path="res://sound/music/Track 09_ Sunset Breeze.wav" id="10_iet0q"]
+[ext_resource type="AudioStream" uid="uid://b03g3vcw16m1i" path="res://sound/music/Track 10_ Sweet Dreams.wav" id="11_v84do"]
+[ext_resource type="AudioStream" uid="uid://n5tnfj73iwox" path="res://sound/sfx/win_jingle.mp3" id="12_564a7"]
+
+[node name="Audio" type="Node2D" unique_id=206413069]
+script = ExtResource("1_qc0l7")
+tracks = Array[AudioStream]([ExtResource("2_cqcg1"), ExtResource("3_564a7"), ExtResource("4_qf6oy"), ExtResource("5_tor12"), ExtResource("6_fajnq"), ExtResource("7_f6syg"), ExtResource("8_enkql"), ExtResource("9_il71m"), ExtResource("10_iet0q"), ExtResource("11_v84do")])
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1542088616]
+unique_name_in_owner = true
+volume_db = -4.0
+bus = &"Music"
+
+[node name="Sfx" type="AudioStreamPlayer" parent="." unique_id=1191966777]
+unique_name_in_owner = true
+max_polyphony = 2
+bus = &"Sfx"
+
+[node name="Jingle" type="AudioStreamPlayer" parent="." unique_id=525292093]
+unique_name_in_owner = true
+stream = ExtResource("12_564a7")
+max_polyphony = 2
+bus = &"Sfx"
+
+[connection signal="finished" from="Music" to="." method="_on_track_finished"]

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://d2tym6tx5kyao"
+path="res://.godot/imported/Track 06_ Starlit Garden.wav-1b2af50d4443d58d9b7b9cec57332d69.sample"
+
+[deps]
+
+source_file="res://sound/music/Track 06_ Starlit Garden.wav"
+dest_files=["res://.godot/imported/Track 06_ Starlit Garden.wav-1b2af50d4443d58d9b7b9cec57332d69.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
