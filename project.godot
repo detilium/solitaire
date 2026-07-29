@@ -15,7 +15,7 @@ config/version="1"
 run/main_scene="uid://p8ncdhqu278m"
 run/disable_stdout=true
 config/features=PackedStringArray("4.6", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="uid://ccdquq86ay0em"
 
 [audio]
 

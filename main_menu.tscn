@@ -3,10 +3,12 @@
 [ext_resource type="Script" uid="uid://c2fvuy627u6ji" path="res://scripts/main_menu.gd" id="1_glbon"]
 [ext_resource type="Texture2D" uid="uid://ctdm7i1babug6" path="res://art/cards/1_Clubs.png" id="1_jix8l"]
 [ext_resource type="Texture2D" uid="uid://dy4nwfth0h7fu" path="res://art/cards/1_Diamonds.png" id="2_glbon"]
-[ext_resource type="FontFile" uid="uid://by05ap1jmmdlr" path="res://fonts/monogram.ttf" id="2_nlkkf"]
+[ext_resource type="Texture2D" uid="uid://dljae6j8l5nhg" path="res://art/title.png" id="2_qe12f"]
 [ext_resource type="Texture2D" uid="uid://da77ve0iw12bi" path="res://art/cards/1_Spades.png" id="3_nlkkf"]
 [ext_resource type="Theme" uid="uid://b6c7r1gddi3b4" path="res://themes/default.tres" id="3_qe12f"]
 [ext_resource type="Texture2D" uid="uid://dath2vbhqc0u5" path="res://art/cards/1_Hearts.png" id="4_qe12f"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qe12f"]
 
 [node name="MainMenu" type="Control" unique_id=1977261154]
 layout_mode = 3
@@ -34,19 +36,27 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/margin_left = 150
-theme_override_constants/margin_top = 150
 theme_override_constants/margin_right = 150
 theme_override_constants/margin_bottom = 150
 
 [node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer" unique_id=734418336]
 layout_mode = 2
 
-[node name="Label" type="Label" parent="MarginContainer/VBoxContainer2" unique_id=1115481261]
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer/VBoxContainer2" unique_id=533298793]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_fonts/font = ExtResource("2_nlkkf")
-theme_override_font_sizes/font_size = 250
-text = "Solitaire"
+size_flags_stretch_ratio = 0.5
+theme_override_styles/panel = SubResource("StyleBoxEmpty_qe12f")
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer2/PanelContainer" unique_id=1672899587]
+texture_filter = 1
+custom_minimum_size = Vector2(1500, 750)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture = ExtResource("2_qe12f")
+expand_mode = 1
+stretch_mode = 4
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer2" unique_id=738483709]
 custom_minimum_size = Vector2(750, 0)
